@@ -6,7 +6,6 @@ I'm Python Developer.
 
 changed profession from communications engineer to programmer/
 
-* 🌍  I'm based in Russia, Yzhno-Sakhalinsk
 * ✉️  You can contact me at [andrey.ivantsiv@gmail.com](mailto:andrey.ivantsiv@gmail.com)
 * 🧠  I'm learning more python
 * ⚡  I have my own small bar without blackjack
